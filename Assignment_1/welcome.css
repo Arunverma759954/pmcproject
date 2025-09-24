@@ -1,0 +1,109 @@
+.myinfo
+{
+    text-align: center;
+    position: relative;
+    top: 250px;
+    left: 450px;
+    width: 500px;
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.myinfo h1{
+    color: gray;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+.myinfo p{
+    font-size: 22px;
+}
+
+.myinfo button{
+    padding: 1em 2em;
+    background-color: #161a20;
+    border: none;
+    border-radius: 1000px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all ease-in .5s;
+}
+
+.myinfo button:hover{
+    background-image: linear-gradient(to bottom right, #008cff, #e100ff);
+}
+
+.myinfo button a{
+    color: #f0f0f0;
+    text-decoration: none;
+}
+
+ul li{
+    padding: 0 5px;
+}
+
+ul li a{    
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.container a img{
+    width: 20%;
+}
+
+.nav-link
+{
+    color:white;
+}
+
+.nav-link:hover
+{
+    color: gray;
+}
+
+video
+{
+    position: absolute;
+    left:00px;
+    bottom: 00px;
+    z-index: -2;
+    height: auto;
+    width: 100%;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+#about{
+    padding-top: 500px;
+}
+
+@media only screen and (max-width:415px) {
+    .nav {
+        display: -ms-flexbox;
+        display: flex;
+        flex-wrap: wrap;
+        padding-left: 0;
+        margin-bottom: 0;
+        list-style: none;
+    }
+
+    .myinfo {
+        text-align: center;
+        position: relative;
+        top: 230px;
+        left: 160px;
+        width: 450px;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    video {
+        position: absolute;
+        left: 0px;
+        bottom: 240px;
+        z-index: -2;
+        height: auto;
+        width: 100%;
+        min-width: 100%;
+        min-height: 100%;
+    }
+}
